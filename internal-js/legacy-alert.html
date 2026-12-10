@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legacy Code</title>
+</head>
+<body>
+    <h1>Old-Style JavaScript</h1>
+    <button type="button" onclick="sayHello()">Say Hello</button>
+    //Text on button
+    <button type="button" id="btnBye">Say Goodbye</button> 
+    //Text on button
+
+    <script>
+        function sayHello() {
+            alert("Hello!"); //Text on page
+        }
+
+        function sayGoodbye() {
+            alert("Goodbye!") //Text on page
+        }
+
+        function init() {
+        var btnBye = document.getElementById("btnBye");
+        btnBye.onclick = sayGoodbye;
+        }
+        //This is what makes the pop up occur - window not windowS
+        window.onload = init;
+    </script>
+</body>
+</html>

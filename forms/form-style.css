@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+form {
+    max-width: 450px;
+}
+
+label {
+    display: inline-block;
+    width: 100px;
+    text-align: right;
+}
+
+.buttons {
+    margin: 5px 0 50px;
+}
+
+/*Version 2*/
+.error {
+    border: 2px solid red;
+}
+
+#errors {
+    color: #b00020;
+    white-space: pre-line;
+}

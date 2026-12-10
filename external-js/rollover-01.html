@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First  JavaScript Code</title>
+</head>
+<body>
+    <h1>JavaScript Hover Alerts - Internal Code</h1>
+    <p>Move your mouse pointer over the button...</p>
+        <button type="button" id="btn">Hover Over Me</button>
+    </p>
+    <script>
+        //A function that shows an alert box
+        function rolloverAlert() {
+            alert("You just hovered your mouse over a button")
+        }
+
+        //Attach the function to the button's mouseover event
+        const btn = document.getElementById("btn");
+        btn.addEventListener("mouseover", rolloverAlert)
+    </script>
+</body>
+</html>
